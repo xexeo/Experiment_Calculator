@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planejador de Experimentos Discretos — Experiment Calculator</title>
+  <meta name="description" content="Aplicação Python/Tkinter para selecionar subconjuntos representativos de experimentos em espaços combinatórios grandes.">
+  <meta name="author" content="Geraldo Xexéo">
+  <meta name="theme-color" content="#1E293B">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./"><img src="assets/logo.svg" alt="Planejador de Experimentos"></a>
+      <nav class="nav-links">
+        <a href="#sobre">Visão Geral</a><a href="#uso">Executar</a>
+        <a class="nav-gh" href="https://github.com/xexeo/Experiment_Calculator">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-logo" src="assets/logo.svg" alt="Planejador de Experimentos">
+        <h1>Selecione experimentos em <em>espaços combinatórios grandes</em>.</h1>
+        <p class="lead">Aplicação desktop em Python/Tkinter com execução em threads para planejar e amostrar configurações de experimentos discretos com controle estatístico.</p>
+        <div class="badges"><span class="badge">Python + Tkinter</span><span class="badge">Planejamento Experimental</span><span class="badge">Código Aberto</span></div>
+        <div class="cta-row"><a class="btn btn-primary" href="https://github.com/xexeo/Experiment_Calculator">Ver no GitHub ↗</a><a class="btn btn-secondary" href="#uso">Como Executar</a></div>
+      </div>
+    </section>
+    
+<section id="sobre">
+  <div class="wrap">
+    <h2>Para que serve</h2>
+    <div class="grid-3">
+      <article class="card"><h3>Espaços Combinatórios</h3><p>Reduz o número de execuções necessárias quando o produto cartesiano de fatores e níveis cresce rapidamente.</p></article>
+      <article class="card"><h3>Interface Desktop Responsiva</h3><p>Interface Tkinter com cálculo assíncrono em threads e exportação/importação de cenários em JSON.</p></article>
+      <article class="card"><h3>Pesquisa Reprodutível</h3><p>Salve configurações de sementes e planos experimentais para documentar artigos e dissertações.</p></article>
+    </div>
+  </div>
+</section>
+<section class="alt" id="uso">
+  <div class="wrap">
+    <h2>Execução Rápida</h2>
+<pre>git clone https://github.com/xexeo/Experiment_Calculator.git
+cd Experiment_Calculator
+python planejador_experimentos_tkinter_v4_threaded.py</pre>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Planejador de Experimentos">
+        <p>© 2026 <a href="https://xexeo.net">Geraldo Xexéo</a> · Programa de Engenharia de Sistemas e Computação, COPPE, Universidade Federal do Rio de Janeiro.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/xexeo/Experiment_Calculator">GitHub ↗</a>
+        <a href="https://xexeo.github.io/">Hub Geraldo Xexéo ↗</a>
+        <a href="https://xexeo.net">xexeo.net ↗</a>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>
